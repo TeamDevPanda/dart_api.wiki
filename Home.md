@@ -6,7 +6,6 @@ In this wiki you will found all the information about how to use the API.
 
 [Users Resources](https://github.com/TeamDevPanda/dart_api/wiki/Users-Resources)  
 [News Resources](https://github.com/TeamDevPanda/dart_api/wiki/News-Resources)  
-[Plateformes Resources](#plateformesresources)  
-[Plateformes Settings Resources](#plateformessettingsresources)  
-[Backoffices Resources](#backofficesresources)  
-[Backoffices Admins Resources](#backofficesadminsresources)  
+[Plateformes Resources](https://github.com/TeamDevPanda/dart_api/wiki/Plateformes-Resources)  
+[Plateformes Settings Resources](https://github.com/TeamDevPanda/dart_api/wiki/Plateformes-Settings-Resouces)  
+[Backoffices Admins Resources](https://github.com/TeamDevPanda/dart_api/wiki/Backoffices-Admins-Resources)  
