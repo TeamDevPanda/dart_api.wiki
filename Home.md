@@ -4,7 +4,7 @@ In this wiki you will found all the information about how to use the API.
 
 ## Table of contents
 
-&nbsp; 1. [Users Resources](#usersresources)  
+&nbsp; 1. [Users Resources](https://github.com/TeamDevPanda/dart_api/wiki/Users-Resources)  
 &nbsp;&nbsp;&nbsp; 1.1 [Allowed Method](#usersallowedmethod)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1.1.1 [GET](#usersgetmethod)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1.1.2 [POST](#userspostmethod)  
