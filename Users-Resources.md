@@ -25,7 +25,7 @@ All this below method are on the url: [http://localhost:9090/api/teampanda/0.1/u
         **Required field not defined yet** 
 
     - **PUT**  
-        Put allow you to update an existing user, you have to pass an id in the url like this:  
+        Put allow you to update an existing user, see example.  
         * _example_ :  
             [http://localhost:9090/api/teampanda/0.1/users/:id](http://localhost:9090/api/teampanda/0.1/users/:id)  
             Where :id is a valid  
@@ -33,7 +33,7 @@ All this below method are on the url: [http://localhost:9090/api/teampanda/0.1/u
 
 
     - **DELETE**  
-        Delete allow you to delete an existing user, you have to pass an id in the url like this:  
+        Delete allow you to delete an existing user, see example.  
         * _example_ :  
             [http://localhost:9090/api/teampanda/0.1/users/:id](http://localhost:9090/api/teampanda/0.1/users/:id)  
             Where :id is a valid id.  
