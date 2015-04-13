@@ -17,7 +17,7 @@ All this below method are on the url: [http://localhost:9090/api/teampanda/0.1/u
             It is used when you want the API skip the first x users.  
             - _example_ :  
                 [http://localhost:9090/api/teampanda/0.1/users?offset=10](http://localhost:9090/api/teampanda/0.1/users?offset=10)  
-                Skip the ten users and return all the rest.
+                Skip the ten first users and return all the rest.
 
     - **POST**  
         Post allow you to create a new user  
