@@ -4,7 +4,7 @@ If you want to test the api when you develop you can get it and launch it on you
 
 ## Get the Dart SDK
 
-You can get the Dart here : [https://www.dartlang.org/](https://www.dartlang.org/)
+You can get Dart here : [https://www.dartlang.org/](https://www.dartlang.org/)
 
 ## Install mongodb
 
