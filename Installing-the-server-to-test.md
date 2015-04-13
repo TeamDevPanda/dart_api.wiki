@@ -6,6 +6,10 @@ If you want to test the api when you develop you can get it and launch it on you
 
 You can get the Dart here : [https://www.dartlang.org/](https://www.dartlang.org/)
 
+## Install mongodb
+
+Follow the instruction on how to download and install mongodb on your machine here : https://www.mongodb.org/downloads
+
 ## Clone this git
 
 ```sh
