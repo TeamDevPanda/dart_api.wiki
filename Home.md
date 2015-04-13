@@ -4,7 +4,7 @@ In this wiki you will found all the information about how to use the API.
 
 ## Install the server on your computer
 
-[https://github.com/TeamDevPanda/dart_api/wiki/Installing-the-server-to-test](https://github.com/TeamDevPanda/dart_api/wiki/Installing-the-server-to-test)
+[Install page](https://github.com/TeamDevPanda/dart_api/wiki/Installing-the-server-to-test)
 
 ## List of Resources
 
