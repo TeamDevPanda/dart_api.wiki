@@ -1,0 +1,16 @@
+# Installing the server to test
+
+If you want to test the api when you develop you can get it and launch it on your own computer.
+
+## Get the Dart SDK
+
+You can get the Dart here : [https://www.dartlang.org/](https://www.dartlang.org/)
+
+## Clone this git
+
+```sh
+git clone git@github.com:TeamDevPanda/dart_api.git
+cd dart_api
+pub get
+dart bin/app.dart # to do this you have to add the dart-sdk folder to your PATH
+```
